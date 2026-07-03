@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "wither": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "type": "minecraft:wither" }
+          }
+        ]
+      }
+    },
+    "dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "type": "minecraft:ender_dragon" }
+          }
+        ]
+      }
+    },
+    "warden": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "type": "minecraft:warden" }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["wither", "dragon", "warden"]
+  ],
+  "rewards": {
+    "function": "solo:xp/kill_boss"
+  }
+}
