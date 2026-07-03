@@ -18,6 +18,24 @@
 2. `sololeveling` フォルダ（`pack.mcmeta` があるフォルダ）をワールドの `datapacks/` に配置
 3. ワールド内で `/reload`
 
+### リソースパック（任意）
+
+影の兵士用の黒オオカミテクスチャと「システム」風アイコンを使う場合は、追加で以下を行ってください。
+
+1. `sololeveling-resources` フォルダを Minecraft の `resourcepacks/` に配置
+2. Minecraft の「設定」→「リソースパック」から `sololeveling-resources` を有効化
+3. データパック導入済みのワールドで `/reload`
+
+リソースパック対応バージョン: Java Edition 1.21.1（pack_format 34）
+
+### アセット再生成（開発者向け）
+
+PNGアセットは外部素材を使わず、スクリプトで生成しています。
+
+```bash
+node scripts/generate-assets.mjs
+```
+
 対応バージョン: Java Edition 1.21 / 1.21.1（pack_format 48）
 
 ## コマンド
